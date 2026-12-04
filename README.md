@@ -16,7 +16,7 @@ The purpose of this repository is to demonstrate my practical technical skills, 
 | [02](./Week-02-FortiGate-Firewall-Administration/README.md) | November 7, 2026 | FortiGate Firewall Administration | Completed |
 | [03](./Week-03-FortiAnalyzer-SOC-Analyst/README.md) | November 14, 2026 | SOC Analyst using FortiAnalyzer | Completed |
 | [04](./Week-04-Digital-Forensics/README.md) | November 22, 2026 | Digital Forensics & Blue Team CTF | Completed |
-| 05 | November 28, 2026 | Penetration Testing & Red Team CTF | Upcoming |
+| [05](./Week-05-Penetration-Testing/README.md) | November 28, 2026 | Penetration Testing & Red Team CTF | Completed (lecture) · Lab pending |
 
 *Click a week number to view the full write-up.*
 
