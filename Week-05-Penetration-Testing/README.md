@@ -108,7 +108,22 @@ dig google.com MX       # DNS lookup (also: nslookup)
 
 The hands-on part of this workshop was **not completed**.
 
-The lab target was provided as a Hyper-V virtual machine export, which needs a Windows PC with an x86 CPU. My only machine is an Apple Silicon Mac, which cannot run Hyper-V or x86 lab VMs natively (the same limitation noted in Week 04). I will add a lab write-up to `labs/` once I have access to a compatible PC.
+The lab target was provided as a Hyper-V virtual machine export, which needs a Windows PC with an x86 CPU. My only machine is an Apple Silicon Mac, which cannot run Hyper-V or x86 lab VMs natively (the same limitation noted in Week 04). I will add a full step-by-step write-up to `labs/` once I have run it on a compatible PC.
+
+### Planned Lab — Red Team Scenario #1
+
+The course CTF platform (Cyber Lab 2026) presents the Week 05 lab as **Red Team Scenario #1**: a single target VM with a static IP in a `11.12.13.0/24` network, worked from a Kali attacker VM. The table below maps each exercise to the skill it builds and the stage of the penetration-testing process it belongs to — this is the lab's **learning plan**, not a solved write-up. Flags are not reproduced here (the course rules forbid sharing them).
+
+| Exercise | Skill it builds | Pentest stage | Core concept |
+| --- | --- | --- | --- |
+| Host Hunt | Finding a live host on a subnet, then enumerating its open TCP ports | Scanning | Host discovery and port scanning |
+| Service Discovery | Identifying which service and version runs behind each open port | Scanning | Service and version enumeration |
+| Weak Login | Understanding why weak or reused credentials are a real entry point | Gaining Access | Credential weakness |
+| Environment Secret | Finding secrets left in insecure places (env vars, config, history) | Post-Exploitation | Sensitive data exposure |
+| Root Access | How an attacker moves from a normal account to higher privileges | Maintaining Access | Privilege escalation |
+| Deleted User | Why traces of a removed account can still remain on a system | Covering Tracks / Forensics | Artifact persistence |
+
+Why this scenario is a good teaching set: it walks the attacker's path end to end — from "what is even on this network?" through access, secrets and escalation, to the forensic traces left behind — so each exercise reinforces one stage of the six-stage process in the diagram above.
 
 ### Key Takeaways
 
