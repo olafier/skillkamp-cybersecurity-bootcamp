@@ -22,6 +22,14 @@ The purpose of this repository is to demonstrate my practical technical skills, 
 
 ---
 
+## Extra Practice
+
+| Date | Platform | Topic | Status |
+|---|---|---|---|
+| December 9, 2026 | TryHackMe SOC Simulator | [Introduction to Phishing](./Extra-Practice/TryHackMe-SOC-Simulator/README.md) (Splunk, phishing triage) | Completed |
+
+---
+
 ## Learning Objectives
 
 Throughout this bootcamp, my objectives are to:
